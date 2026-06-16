@@ -1,0 +1,7 @@
+{
+  "verification_data": {
+    "station_code": "STA_01",
+    "measurement_timestamp": "2023-10-01 10:00:00",
+    "pollutant": "PM2.5"
+  }
+}
